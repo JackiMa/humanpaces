@@ -70,6 +70,7 @@ var K=Object.defineProperty;var X=(a,e,t)=>e in a?K(a,e,{enumerable:!0,configura
   `}function O(a,e,t=""){return`
     <div class="act-header rv">
       <div class="act-head-left">
+        <span class="act-eyebrow">${a.eyebrow}</span>
         <h2 class="act-claim" id="claim-${e}">${a.claim}</h2>
       </div>
       ${t?`<div class="act-head-right">${t}</div>`:""}
